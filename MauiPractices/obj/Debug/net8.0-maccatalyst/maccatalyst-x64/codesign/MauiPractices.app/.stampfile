@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/semabdulazizova/Documents/MauiPractices/MauiPractices/obj/Debug/net8.0-maccatalyst/maccatalyst-x64/Entitlements.xcent /Users/semabdulazizova/Documents/MauiPractices/MauiPractices/bin/Debug/net8.0-maccatalyst/maccatalyst-x64/MauiPractices.app
